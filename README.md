@@ -28,7 +28,7 @@ flutter pub get
 flutter run
 ```
 
-## Discussion
+## Lab Activity 1: Discussion
 
 I integrated the image in `newsfeed_card.dart` using Flutter's `Image.asset` widget and made it dynamic by checking whether an image path is provided; if the image file is missing, the card displays a grey placeholder instead of crashing.
 
